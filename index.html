@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MY Debut Invitation</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <b>MY 18th Birthday!</b>
+    <button class="btn" type="button"
+      onclick="document.getElementById('participants').scrollIntoView({behavior:'smooth'})">
+     Find Your Name
+    </button>
+  </div>
+
+  <section class="hero">
+    <h1>NADINE</h1>
+    <p>A Night Where Love Spoke Without Words</p>
+    <div class="meta">
+      <div><b>Date</b><br>FEBUARY 02, 2026</div>
+      <div><b>Time</b><br>00:00 PM</div>
+      <div><b>Venue</b><br>Venue Name</div>
+    </div>
+    <br>
+    <a href="#rsvp" class="btn primary" style="text-decoration:none;display:inline-block;">RSVP</a>
+  </section>
+
+  <section class="card">
+    <h2>About</h2>
+    <p>We are deeply thankful to everyone who celebrated with us and filled this night with joy and love. Your presence made this milestone even more special.
+
+— The Debutante & Family</p>
+  </section>
+
+  <section class="card">
+    <h2>Event Details</h2>
+    <p><b>Dress Code:</b> Purple / Formal</p>
+  </section>
+
+  <section class="card">
+    <h2>Program Highlights</h2>
+    <p class="small">18 Roses • 18 Candles • 18 Treasures • 18 Yellow Bills</p>
+  </section>
+
+  <section class="card" id="participants">
+    <h2>Program Participants</h2>
+    <p class="small">Search your name, then tap it to auto-fill the RSVP form.</p>
+
+    <div class="tabs">
+      <button class="tab active" type="button" data-tab="roses">Roses</button>
+      <button class="tab" type="button" data-tab="candles">Candles</button>
+      <button class="tab" type="button" data-tab="treasures">Treasures</button>
+      <button class="tab" type="button" data-tab="yellow">Yellow Bills</button>
+    </div>
+
+    <div class="search">
+      <input id="search" placeholder="Search your name…">
+    </div>
+
+    <div class="list" id="list"></div>
+    <p class="small" id="countLine"></p>
+  </section>
+
+  <section class="card" id="rsvp">
+    <h2>RSVP</h2>
+    <p class="small">This saves to Google Sheets (mini database).</p>
+
+    <form id="rsvpForm">
+      <input id="rsvpName" placeholder="Name (tap your name above to fill quickly)" required>
+      <input id="rsvpContact" placeholder="Contact (Phone/Messenger)">
+      <select id="rsvpGuests">
+        <option value="1">1 Guest</option>
+        <option value="2">2 Guests</option>
+        <option value="3">3 Guests</option>
+        <option value="4">4 Guests</option>
+      </select>
+      <textarea id="rsvpMessage" placeholder="Message (optional)"></textarea>
+
+      <button class="btn primary" id="submitBtn" type="submit" disabled>Submit RSVP 😊</button>
+      <div class="status" id="statusBox"></div>
+    </form>
+
+    <p class="small" style="margin-top:10px;">
+      Admin note: Your Apps Script Web App URL must end with <b>/exec</b> and be deployed to <b>Anyone</b>.
+    </p>
+  </section>
+
+  <footer>With love, the debutante and family 💜</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
